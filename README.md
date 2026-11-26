@@ -1,8 +1,8 @@
 <!-- DRAF README profil GitHub — PERSIAPAN L151.
-     Ganti semua <username> dengan handle GitHub setelah akun dibuat.
-     Berkas ini nantinya menjadi README repo <username>/<username>. -->
+     Ganti semua gaeloro dengan handle GitHub setelah akun dibuat.
+     Berkas ini nantinya menjadi README repo gaeloro/gaeloro. -->
 
-# Halo, saya <username> 👋
+# Halo, saya gaeloro 👋
 
 Pembelajar rekayasa perangkat lunak yang sedang menempuh kurikulum
 mandiri 152 pelajaran — dari fondasi pemrograman sampai proyek akhir —
@@ -29,18 +29,18 @@ Docker & DevOps dasar · Git
 
 ## Repo terpin
 
-1. [<username>/kalku](https://github.com/<username>/kalku) —
+1. [gaeloro/kalku](https://github.com/gaeloro/kalku) —
    interpreter bahasa mini berbahasa Indonesia.
-2. [<username>/titipku](https://github.com/<username>/titipku) —
+2. [gaeloro/titipku](https://github.com/gaeloro/titipku) —
    aplikasi penitipan barang full-stack siap pamer.
-3. [<username>/titipku-hardening](https://github.com/<username>/titipku-hardening) —
+3. [gaeloro/titipku-hardening](https://github.com/gaeloro/titipku-hardening) —
    laporan & artefak hardening TitipKu.
-4. [<username>/dbku](https://github.com/<username>/dbku) —
+4. [gaeloro/dbku](https://github.com/gaeloro/dbku) —
    database key-value persisten dengan AOF + snapshot.
 
 ## Tulisan
 
 Artikel teknis saya terbit di dev.to:
-[<username> di dev.to](https://dev.to/<username>) — tulisan pertama
+[gaeloro di dev.to](https://dev.to/gaeloro) — tulisan pertama
 membahas cara kerja interpreter Kalku dan satu bug presedensi yang
 hampir lolos.
